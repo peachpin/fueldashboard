@@ -4,11 +4,11 @@
     "requested_start": "2026-11-29",
     "requested_end": "2026-12-05",
     "observed_start": "2026-11-29",
-    "observed_end": "2026-12-04",
-    "observed_days": 6,
+    "observed_end": "2026-12-05",
+    "observed_days": 7,
     "requested_days": 7,
     "reaches_requested_start": true,
-    "reaches_requested_end": false
+    "reaches_requested_end": true
   },
   "pagination": {
     "complete": true,
