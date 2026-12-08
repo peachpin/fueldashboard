@@ -1,10 +1,10 @@
 {
-  "strategy": "single_range:2026-12-01 to 2026-12-07:button",
+  "strategy": "single_range:2026-12-02 to 2026-12-08:button",
   "coverage": {
-    "requested_start": "2026-12-01",
-    "requested_end": "2026-12-07",
-    "observed_start": "2026-12-01",
-    "observed_end": "2026-12-07",
+    "requested_start": "2026-12-02",
+    "requested_end": "2026-12-08",
+    "observed_start": "2026-12-02",
+    "observed_end": "2026-12-08",
     "observed_days": 7,
     "requested_days": 7,
     "reaches_requested_start": true,
@@ -30,7 +30,7 @@
       },
       {
         "meta": "type=text id=pc-date_range_picker-4 placeholder=Select date range class=form-control flatpickr-input",
-        "value": "2026-12-05 to 2026-12-07",
+        "value": "2026-12-06 to 2026-12-08",
         "visible": true
       },
       {
@@ -70,7 +70,7 @@
       },
       {
         "meta": "type=text id=pc-date_range_picker-4 placeholder=Select date range class=form-control flatpickr-input",
-        "value": "2026-12-01 to 2026-12-07",
+        "value": "2026-12-02 to 2026-12-08",
         "visible": true
       },
       {
