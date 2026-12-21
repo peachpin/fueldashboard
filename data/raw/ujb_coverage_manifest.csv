@@ -101,9 +101,10 @@ date,coverage_status,requested_start,requested_end,observed_transactions,evidenc
 2026-12-13,COMPLETE,2026-12-13 00:00:00,2026-12-19 00:00:00,81,pagination_complete:next_disabled_last_page
 2026-12-14,COMPLETE,2026-12-14 00:00:00,2026-12-20 00:00:00,84,pagination_complete:next_disabled_last_page
 2026-12-15,COMPLETE,2026-12-15 00:00:00,2026-12-21 00:00:00,90,pagination_complete:next_disabled_last_page
-2026-12-16,COMPLETE,2026-12-15 00:00:00,2026-12-21 00:00:00,89,pagination_complete:next_disabled_last_page
-2026-12-17,COMPLETE,2026-12-15 00:00:00,2026-12-21 00:00:00,83,pagination_complete:next_disabled_last_page
-2026-12-18,COMPLETE,2026-12-15 00:00:00,2026-12-21 00:00:00,90,pagination_complete:next_disabled_last_page
-2026-12-19,COMPLETE,2026-12-15 00:00:00,2026-12-21 00:00:00,85,pagination_complete:next_disabled_last_page
-2026-12-20,COMPLETE,2026-12-15 00:00:00,2026-12-21 00:00:00,80,pagination_complete:next_disabled_last_page
-2026-12-21,COMPLETE,2026-12-15 00:00:00,2026-12-21 00:00:00,12,pagination_complete:next_disabled_last_page
+2026-12-16,COMPLETE,2026-12-16 00:00:00,2026-12-22 00:00:00,89,pagination_complete:next_disabled_last_page
+2026-12-17,COMPLETE,2026-12-16 00:00:00,2026-12-22 00:00:00,83,pagination_complete:next_disabled_last_page
+2026-12-18,COMPLETE,2026-12-16 00:00:00,2026-12-22 00:00:00,90,pagination_complete:next_disabled_last_page
+2026-12-19,COMPLETE,2026-12-16 00:00:00,2026-12-22 00:00:00,85,pagination_complete:next_disabled_last_page
+2026-12-20,COMPLETE,2026-12-16 00:00:00,2026-12-22 00:00:00,80,pagination_complete:next_disabled_last_page
+2026-12-21,COMPLETE,2026-12-16 00:00:00,2026-12-22 00:00:00,77,pagination_complete:next_disabled_last_page
+2026-12-22,COMPLETE,2026-12-16 00:00:00,2026-12-22 00:00:00,0,pagination_complete:next_disabled_last_page
