@@ -30,7 +30,7 @@
       },
       {
         "meta": "type=text id=pc-date_range_picker-4 placeholder=Select date range class=form-control flatpickr-input",
-        "value": "2026-12-23 to 2026-12-25",
+        "value": "2026-12-24 to 2026-12-26",
         "visible": true
       },
       {
