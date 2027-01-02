@@ -118,4 +118,4 @@ date,coverage_status,requested_start,requested_end,observed_transactions,evidenc
 2026-12-30,COMPLETE,2026-12-27 00:00:00,2027-01-02 00:00:00,83,pagination_complete:next_disabled_last_page
 2026-12-31,COMPLETE,2026-12-27 00:00:00,2027-01-02 00:00:00,84,pagination_complete:next_disabled_last_page
 2027-01-01,COMPLETE,2026-12-27 00:00:00,2027-01-02 00:00:00,85,pagination_complete:next_disabled_last_page
-2027-01-02,COMPLETE,2026-12-27 00:00:00,2027-01-02 00:00:00,0,pagination_complete:next_disabled_last_page
+2027-01-02,COMPLETE,2026-12-27 00:00:00,2027-01-02 00:00:00,65,pagination_complete:next_disabled_last_page
